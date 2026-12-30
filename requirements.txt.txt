@@ -6,3 +6,11 @@ pymysql
 sqlalchemy
 ipython-sql
 prettytable<3.12
+sentence-transformers==5.1.1
+--extra-index-url https://download.pytorch.org/whl/cu128
+
+torch==2.7.1+cu128
+torchvision==0.22.1+cu128
+torchaudio==2.7.1+cu128
+torch-lr-finder==0.2.2
+
